@@ -45,21 +45,21 @@ As seguintes informações estão disponíveis para cada solicitação de redime
 
 ## Solicitar capacidade de sobretensão
 
-Os comerciantes da Adobe Commerce em nossa infraestrutura em nuvem que antecipam a necessidade de capacidade adicional durante a temporada de festas devem [enviar um tíquete de suporte de capacidade de pico](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/how-to-request-temporary-magento-upsize.html) por meio de nossa Central de Ajuda, indicando as datas e as necessidades de capacidade esperadas no tíquete. Observe que o aumento da capacidade exigirá o uso da capacidade excedente licenciada.
+Os comerciantes da Adobe Commerce em nossa infraestrutura em nuvem que antecipam a necessidade de capacidade adicional durante a temporada de festas devem [enviar um tíquete de suporte de capacidade de pico](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/how-to-request-temporary-magento-upsize.html?lang=pt-BR) por meio de nossa Central de Ajuda, indicando as datas e as necessidades de capacidade esperadas no tíquete. Observe que o aumento da capacidade exigirá o uso da capacidade excedente licenciada.
 
 >[!NOTE]
 >
 >Recomendamos enviar esses tíquetes com pelo menos 48 horas úteis de antecedência em relação à necessidade de capacidade; além disso, recomendamos que as solicitações para o período Black Friday / Cyber Monday sejam feitas com a maior antecedência possível, já que a capacidade durante esse período é limitada.
 
-Precisa de mais orientação sobre como se preparar para o tráfego de pico de temporada? Os comerciantes da Adobe Commerce em nossa infraestrutura em nuvem podem entrar em contato com a equipe de conta da Adobe para obter ajuda, estratégia e dicas de planejamento para se preparar para uma temporada de pico bem-sucedida. Também recomendamos consultar o [Blog do Adobe for Business](https://business.adobe.com/blog/) para obter dicas de estratégia o ano todo.
+Precisa de mais orientação sobre como se preparar para o tráfego de pico de temporada? Os comerciantes da Adobe Commerce em nossa infraestrutura em nuvem podem entrar em contato com a equipe de conta da Adobe para obter ajuda, estratégia e dicas de planejamento para se preparar para uma temporada de pico bem-sucedida. Também recomendamos consultar o [Blog do Adobe for Business](https://business.adobe.com/br/blog/) para obter dicas de estratégia o ano todo.
 
 ## Leitura relacionada
 
-Para obter uma lista de verificação abrangente entre soluções e práticas recomendadas para preparar seus sistemas e equipes para a temporada de pico, consulte o [Guia do Adobe DX Unified Holiday Readiness](https://experienceleague.adobe.com/en/docs/support-resources/data-sheets/unified-holiday-readiness).
+Para obter uma lista de verificação abrangente entre soluções e práticas recomendadas para preparar seus sistemas e equipes para a temporada de pico, consulte o [Guia do Adobe DX Unified Holiday Readiness](https://experienceleague.adobe.com/pt-br/docs/support-resources/data-sheets/unified-holiday-readiness).
 
 Recursos para analisar sua capacidade:
 
-* [Cálculo de alocação de CPU para Adobe Commerce na nuvem](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-cpu-allocation-calculation.html)
-* [Verifique se o upsize das instâncias do host é necessário para o Adobe Commerce na nuvem](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-check-if-upsize-for-hosts-instances-is-needed.html)
-* [Verificar a configuração do CPU do host para o Adobe Commerce na nuvem](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-check-hosts-cpu-configuration.html)
-* [Identificar e medir paralisações do Adobe Commerce na nuvem](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/how-to-identify-outages.html)
+* [Cálculo de alocação de CPU para Adobe Commerce na nuvem](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-cpu-allocation-calculation.html?lang=pt-BR)
+* [Verifique se o upsize das instâncias do host é necessário para o Adobe Commerce na nuvem](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-check-if-upsize-for-hosts-instances-is-needed.html?lang=pt-BR)
+* [Verificar a configuração do CPU do host para o Adobe Commerce na nuvem](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/magento-commerce-cloud-check-hosts-cpu-configuration.html?lang=pt-BR)
+* [Identificar e medir paralisações do Adobe Commerce na nuvem](https://experienceleague.adobe.com/docs/commerce-knowledge-base/kb/how-to/how-to-identify-outages.html?lang=pt-BR)
