@@ -12,9 +12,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4b28824c942028c3152a2b59f15bcde436a91185
+source-git-commit: 949dcba822f158faf303514f862430dd42c0e3d2
 workflow-type: tm+mt
-source-wordcount: '499'
+source-wordcount: '486'
 ht-degree: 11%
 ---
 # Perguntas frequentes sobre o [!DNL Adobe Business Platform] e Admin Console
@@ -101,12 +101,7 @@ O AAC fornecerá aos clientes as melhores atualizações e recursos aprimorados 
 
 +++**Quais são os recursos de treinamento disponíveis para o AAC?**
 
-&lt;https://helpx.adobe.com/br/enterprise/using/admin-console.html >
+&lt;https://helpx.adobe.com/enterprise/using/admin-console.html >
 
 +++
 
-+++**Que novos recursos estão atualmente disponíveis na AAC para clientes no Workfront?**
-
-
-
-+++
