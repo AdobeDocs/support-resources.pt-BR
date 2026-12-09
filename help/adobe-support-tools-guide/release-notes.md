@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
+source-git-commit: 6e9e69239721640935373310a5a792cadf3817ea
 workflow-type: tm+mt
-source-wordcount: '2614'
+source-wordcount: '2701'
 ht-degree: 0%
 ---
 
@@ -40,6 +40,14 @@ Essas notas de versão contêm atualizações para o suporte da Experience Leagu
 ![Novos](../adobe-support-tools-guide/assets/new.svg) Novos recursos
 ![Correção](../adobe-support-tools-guide/assets/fix.svg) Correções e melhorias
 ![Bug](../adobe-support-tools-guide/assets/bug.svg) Problemas conhecidos
+
+## 9 de dezembro de 2026 - Enviar casos do Premium Learning no Suporte da Experience League
+
+1. Se você tiver uma assinatura do Premium Learning, agora poderá enviar casos sobre o Premium Learning no Suporte da Experience League.
+
+1. Os direitos da Premium Learning não estão vinculados a uma única organização. É possível gerenciar casos do Premium Learning em qualquer organização selecionada, se o endereço de email com o qual você faz logon tiver acesso ao Premium Learning.
+
+1. Inicialmente, os casos só podem ser enviados por meio do formulário de caso clássico. O **bate-papo de IA** para o Premium Learning será adicionado em uma versão futura.
 
 ## 15 de setembro de 2026 - Atualizações do Suporte fora do expediente no Japão
 
