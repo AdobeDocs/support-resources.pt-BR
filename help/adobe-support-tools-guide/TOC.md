@@ -6,9 +6,9 @@ feature: Support
 type: Documentation
 index: true
 role: User, Admin
-source-git-commit: 5c224ff05365a96b1259adcde2bea70061fe27e5
+source-git-commit: 4e5207091fcb0791a2ae238142c75f720c71f6ff
 workflow-type: tm+mt
-source-wordcount: '397'
+source-wordcount: '403'
 ht-degree: 2%
 ---
 # Guia de ferramentas e suporte do Adobe {#adobe-support-tools-guide}
@@ -35,7 +35,7 @@ ht-degree: 2%
   - [Adotar a administração global](adobe-admin-console/adopt-global-administration.md)
   - [Gerenciar hierarquia da organização](adobe-admin-console/set-up-organizations.md)
   - [Criar relatórios de atribuição de licença para várias organizações e produtos](adobe-admin-console/create-license-assignment-reports-for-multiple-organizations.md)
-  - [Selecione uma organização na Global Admin Console](adobe-admin-console/select-an-organization-in-the-global-admin-console.md)
+  - [Select uma organização na Global Admin Console](adobe-admin-console/select-an-organization-in-the-global-admin-console.md)
   - [Gerenciar administradores](adobe-admin-console/manage-administrators.md)
   - [Gerenciar perfis de produto no Global Admin Console](adobe-admin-console/manage-product-profiles.md)
   - [Atualizar políticas da organização na Global Admin Console](adobe-admin-console/update-policies.md)
@@ -53,6 +53,7 @@ ht-degree: 2%
   - [Perguntas frequentes](faq.md)
 - Suporte ao Adobe Commerce {#adobe-commerce-support}
   - [Visão geral de suporte do Adobe Commerce](adobe-commerce-support/adobe-commerce-support-overview.md)
+  - [Perguntas frequentes sobre Adobe Commerce na infraestrutura em nuvem](adobe-commerce-support/adobe-commerce-on-cloud-infrastructure-faq.md)
   - Disponibilidade para feriados do Adobe Commerce {#adobe-commerce-holiday-readiness}
     - [Visão geral](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/holiday-readiness-overview.md)
     - [Otimização do desempenho](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/performance-optimization.md)
