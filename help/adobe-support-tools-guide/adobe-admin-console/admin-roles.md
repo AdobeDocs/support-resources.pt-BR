@@ -75,7 +75,7 @@ Para adicionar ou convidar um administrador:
    >* As opções nessa tela dependem da sua conta e da função do administrador. Você pode conceder os mesmos privilégios que possui ou privilégios para uma função sob a sua na hierarquia.
    >* Como administrador do sistema de uma equipe, você pode atribuir apenas uma função de administrador: Administrador do sistema.
 
-1. Selecione uma ou mais funções administrativas.
+1. Select com uma ou mais funções de administrador.
 1. Em Tipos de administrador, como Administrador de produto, Administrador de perfil de produto e Administrador de grupo de usuários, selecione os produtos, perfis e grupos específicos, respectivamente.
 
    >[!NOTE]

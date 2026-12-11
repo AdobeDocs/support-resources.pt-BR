@@ -25,7 +25,7 @@ topic_v2:
 source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
 workflow-type: tm+mt
 source-wordcount: '1045'
-ht-degree: 1%
+ht-degree: 2%
 ---
 # Atualizar políticas da organização na Global Admin Console
 
@@ -47,9 +47,9 @@ Por exemplo, se a política **Domínios de Declaração** estiver definida como 
 Para modificar as políticas de uma organização, faça o seguinte:
 
 1. Na Global Admin Console, [selecione uma organização](https://helpx.adobe.com/br/enterprise/global-admin-console/overview.html) para editar e navegue até a guia **[!UICONTROL Políticas]**.
-1. Selecione o botão de alternância da política relevante para permitir ou impedir sua permissão. Você também pode bloquear uma política para que ninguém, exceto um administrador global da [organização selecionada](https://helpx.adobe.com/br/enterprise/global-admin-console/overview.html) ou sua organização principal, possa alterá-la ou desbloqueá-la.
+1. Select alterna a política relevante para permitir ou impedir sua permissão. Você também pode bloquear uma política para que ninguém, exceto um administrador global da [organização selecionada](https://helpx.adobe.com/br/enterprise/global-admin-console/overview.html) ou sua organização principal, possa alterá-la ou desbloqueá-la.
 1. Para bloquear uma política, selecione o ícone **[!UICONTROL Bloquear]** ![Bloquear](./assets/lock.png). Passar o mouse sobre o bloqueio exibe o nome da organização selecionada. Saiba mais sobre [bloqueios de política](#policy-locks).
-1. Selecione **[!UICONTROL Revisar alterações pendentes]** depois de concluir a edição das organizações. Depois de revisar, selecione **[!UICONTROL Enviar alterações]** para [executá-las](https://helpx.adobe.com/br/enterprise/global-admin-console/execute-jobs.html).
+1. Select **[!UICONTROL Revise as Alterações Pendentes]** depois de concluir a edição das organizações. Depois de revisar, selecione **[!UICONTROL Enviar alterações]** para [executá-las](https://helpx.adobe.com/br/enterprise/global-admin-console/execute-jobs.html).
 
 ## Bloqueios de política {#policy-locks}
 
