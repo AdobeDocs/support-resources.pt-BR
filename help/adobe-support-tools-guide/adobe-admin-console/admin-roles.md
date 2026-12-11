@@ -36,7 +36,7 @@ A hierarquia administrativa pode ser usada para atender aos requisitos exclusivo
 
 >[!NOTE]
 >
->A hierarquia administrativa não se aplica aos clientes das equipes. Os clientes das equipes têm uma única função de **Administrador do sistema**. O proprietário do contrato (_anteriormente conhecido como **Administrador principal**&#x200B;_) é o administrador do sistema com acesso aos detalhes do contrato e ao histórico de cobrança. Se você for o proprietário do contrato atual, poderá indicar um administrador do sistema existente (_ anteriormente mencionado como **administrador secundário**&#x200B;_) como o proprietário do contrato.
+>A hierarquia administrativa não se aplica aos clientes das equipes. Os clientes das equipes têm uma única função de **Administrador do sistema**. O proprietário do contrato (_anteriormente conhecido como **Administrador principal**_) é o administrador do sistema com acesso aos detalhes do contrato e ao histórico de cobrança. Se você for o proprietário do contrato atual, poderá indicar um administrador do sistema existente (_ anteriormente mencionado como **administrador secundário**_) como o proprietário do contrato.
 
 ![imagem do administrador](../assets/storage_admin.png)
 
@@ -75,7 +75,7 @@ Para adicionar ou convidar um administrador:
    >* As opções nessa tela dependem da sua conta e da função do administrador. Você pode conceder os mesmos privilégios que possui ou privilégios para uma função sob a sua na hierarquia.
    >* Como administrador do sistema de uma equipe, você pode atribuir apenas uma função de administrador: Administrador do sistema.
 
-1. Selecione uma ou mais funções administrativas.
+1. Select com uma ou mais funções de administrador.
 1. Em Tipos de administrador, como Administrador de produto, Administrador de perfil de produto e Administrador de grupo de usuários, selecione os produtos, perfis e grupos específicos, respectivamente.
 
    >[!NOTE]
